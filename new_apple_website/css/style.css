@@ -1,0 +1,855 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* header */
+.top-bar {
+    background-color: black;
+    color: white;
+    font-weight: 200;
+    font-size: 0.75em;
+    position: fixed;      
+    top: 0;               
+    width: 100%;          
+    z-index: 1000; 
+}
+
+img {
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+}
+
+body{
+    font-size: 20px;
+    font-family: 'montserrat', sans-serif;
+}
+
+.top-bar ul{
+    display:flex;
+    justify-content: space-between;
+}
+
+.navbar {
+    width: 1000px;
+    padding: 0 10px;
+    margin: 0 auto;
+}
+
+.top-bar .navbar ul li a{
+    text-decoration: none ;
+    color: white;
+}
+
+.navbar ul{
+    list-style: none;
+}
+
+.top-bar .navbar ul li {
+    padding: 14px 0 8px;
+    height: 25px;
+    opacity: 0.8;
+}
+
+.top-bar .navbar ul li:hover {
+    opacity: 1;
+}
+
+.logo, .search, .cart{
+    width:18px;
+}
+
+.top-bar .navbar ul li.logo {
+    padding:12px 0 10px;
+}
+
+.top-bar .navbar ul li.search {
+    padding: 14px 0 8px;
+}
+
+.top-bar .navbar ul li.cart {
+    padding: 12px 0 10px;
+}
+
+/* =====================
+   FOOTER
+   ===================== */
+.footer {
+  background-color: #f5f5f7;
+  color: #1d1d1f;
+  font-size: .65em;
+}
+
+.upper-text-container a{
+    text-decoration: none;
+    text-decoration: underline;
+    color: #000000;
+}
+
+.upper-text-container {
+  width: 980px;
+  margin: 0 auto;
+}
+
+.upper-text-container p,
+.middle-text p {
+  margin-bottom: 16px;
+}
+
+.middle-text {
+   width: 1020px;
+   margin: 0 auto;
+   border-bottom: 1px solid #d2d2d7;
+   padding: 17px 0 20px;
+}
+
+.lower-text {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.lower-text ul{
+    list-style: none;
+    padding: 20px 0;
+}
+
+.lower-text ul li{
+    padding: 5px 0;
+    font-size: 0.9em;
+}
+
+.lower-text ul li a{
+    text-decoration: none;
+    color: #515154;
+}
+
+.lower-text ul li a:hover{
+    text-decoration: underline;
+}
+
+.lower-text h3{
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.lower-text, .shop-methods {
+    width: 1020px;
+    margin: 0 auto;
+}
+
+.legal-row{
+    width: 1020px;
+    margin: 0 auto;
+}
+
+.shop-methods a {
+    color: #0066cc;
+    text-decoration: underline;
+}
+
+.shop-methods {
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #d2d2d7;
+    line-height: 1.5;
+}
+
+.legal-row {
+    line-height: 1.5;
+}
+
+.legal-links a {
+    color: #515154;
+    text-decoration: none;
+}
+
+.legal-links a:hover {
+    color: #1d1d1f;
+    text-decoration: underline;
+}
+
+
+
+.location a {
+    color: #515154;
+    text-decoration: none;
+}
+
+.location a:hover {
+    color: #1d1d1f;
+    text-decoration: underline;
+}
+
+.legal-row{
+    display: flex;
+    -webkit-box-pack: justify;
+    justify-content: space-between;
+}
+
+/* =====================
+   SHARED
+   ===================== */
+
+.title-wraper {
+    font-weight: 600;
+    font-size: 56px;
+}
+
+.description-wrapper {
+    font-size: 26px;
+    padding: 10px 0;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 11px 23px;
+    border-radius: 999px;
+    box-sizing: border-box;
+    height: 40px;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-filled {
+    background-color: #0071e3;
+    color: #ffffff;
+    border: 1px solid #0071e3;
+}
+
+.btn-filled:hover {
+    background-color: #0077ed;
+    border-color: #0077ed;
+}
+
+.btn-outlined {
+    background-color: transparent;
+    color: #0071e3;
+    border: 1px solid #0071e3;
+}
+
+.btn-outlined:hover {
+    background-color: #0071e3;
+    color: #ffffff;
+}
+
+.links-wrapper ul {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    align-items: center;
+}
+
+/* =====================
+   SECTION 1 — iPhone 17 Pro
+   ===================== */
+.first-highlight-wrapper {
+    background-image: url("../image/hero_iphone_17_pro__bknyzxfk2agi_largetall.jpg");
+    height: 680px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding: 50px 20px 0;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+.first-highlight-wrapper .internal-wrapper {
+    width: 100%;
+}
+
+/* =====================
+   SECTION 2 — iPhone 17
+   ===================== */
+.second-highlight-wrapper {
+    background-color: #f5f5f7;
+    background-image: url("../image/hero_iphone_17__c5vvimu9a20y_largetall.jpg");
+    height: 580px;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding: 50px 20px 0;
+    color: #1d1d1f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* =====================
+   SECTION 3 — MacBook Air
+   ===================== */
+.third-highlight-wrapper {
+    background-image: url("../image/hero_macbook_air_m5__w2bjb22ky7my_largetall.jpg");
+    height: 580px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding: 50px 20px 0;
+    color: #1d1d1f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* =====================
+   SECTION 4 — WWDC + College
+   ===================== */
+.fourth-highlight-wrapper {
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    gap: 12px;
+}
+
+.left-side-wrapper,
+.right-side-wrapper {
+    height: 580px;
+    width: calc(50% - 6px);
+    box-sizing: border-box;
+    border-radius: 18px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+}
+
+.fourth-highlight-wrapper .left-side-wrapper {
+    background-image: url("../image/promo_wwdc26_announce_b__b58bcmqvfwia_large.jpg");
+    background-color: #000;
+    background-position: center top;
+    justify-content: flex-end;
+}
+
+.fourth-highlight-wrapper .left-side-wrapper .text-content {
+    color: #fff;
+    padding: 20px 30px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.fourth-highlight-wrapper .left-side-wrapper .title-wraper {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 600;
+    padding: 0;
+    margin-bottom: 8px;
+}
+
+.fourth-highlight-wrapper .left-side-wrapper .description-wrapper {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.85);
+    padding: 0 0 16px;
+    line-height: 1.5;
+}
+
+.fourth-highlight-wrapper .left-side-wrapper .links-wrapper ul {
+    margin: 0;
+}
+
+.fourth-highlight-wrapper .right-side-wrapper {
+    background-image: url("../image/promo_college_students__bxqdcoxgjzw2_large.jpg");
+    background-color: #f5f5f7;
+    background-position: center bottom;
+    justify-content: flex-start;
+}
+
+.fourth-highlight-wrapper .right-side-wrapper .text-content {
+    padding: 20px 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.fourth-highlight-wrapper .right-side-wrapper .title-wraper {
+    color: #1d1d1f;
+    font-size: 40px;
+    font-weight: 600;
+    padding: 0;
+    margin-bottom: 2px;
+}
+
+.fourth-highlight-wrapper .right-side-wrapper .description-wrapper {
+    font-size: 19px;
+    color: #1d1d1f;
+    padding: 0;
+    line-height: 1.2;
+}
+
+.fourth-highlight-wrapper .right-side-wrapper .links-wrapper ul {
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+/* =====================
+   SECTIONS 5 & 6 — 2x2 card grid
+   ===================== */
+.fifth-highlight-wrapper,
+.sixth-highlight-wrapper {
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0 12px 12px;
+    gap: 12px;
+}
+
+.fifth-left-wrapper,
+.fifth-right-wrapper,
+.sixth-left-wrapper,
+.sixth-right-wrapper {
+    height: 500px;
+    width: calc(50% - 6px);
+    box-sizing: border-box;
+    border-radius: 18px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+}
+
+.fifth-left-wrapper {
+    background-image: url("../image/promo_ipad_air_m4__f9ie3h3pzr6m_large (2).jpg");
+    background-color: #d6eef8;
+    justify-content: flex-start;
+}
+
+.fifth-right-wrapper {
+    background-image: url("../image/promo_apple_card_airpods__cq0gu2a9hxkm_large.jpg");
+    background-color: #f5f5f7;
+    justify-content: flex-start;
+}
+
+.sixth-left-wrapper {
+    background-image: url("../image/promo_iphone_tradein__bugw15ka691e_large.jpg");
+    background-color: #f5f5f7;
+    justify-content: flex-start;
+}
+
+.sixth-right-wrapper {
+    background-image: url("../image/promo_carrier__e0izvxwqosgi_large.jpg");
+    background-color: #f5f5f7;
+    justify-content: flex-start;
+}
+
+.fifth-left-wrapper .text-content,
+.fifth-right-wrapper .text-content,
+.sixth-left-wrapper .text-content,
+.sixth-right-wrapper .text-content {
+    padding: 40px 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+
+.fifth-left-wrapper .title-wraper,
+.fifth-right-wrapper .title-wraper,
+.sixth-left-wrapper .title-wraper {
+    font-size: 36px;
+    font-weight: 600;
+    color: #1d1d1f;
+    padding: 0;
+    margin-bottom: 6px;
+}
+
+.fifth-left-wrapper .title-wraper em {
+    font-style: italic;
+    font-weight: 300;
+}
+
+.sixth-right-wrapper .title-wraper {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1d1d1f;
+    padding: 0;
+    margin-bottom: 6px;
+    line-height: 1.2;
+}
+
+.fifth-left-wrapper .description-wrapper,
+.fifth-right-wrapper .description-wrapper,
+.sixth-left-wrapper .description-wrapper,
+.sixth-right-wrapper .description-wrapper {
+    font-size: 17px;
+    color: #1d1d1f;
+    padding: 0;
+    line-height: 1.4;
+}
+
+.sixth-right-wrapper .description-wrapper {
+    font-size: 17px;
+    color: #1d1d1f;
+    padding: 0;
+    line-height: 1.4;
+}
+
+.fifth-right-wrapper .sub-description {
+    font-size: 12px;
+    color: #6e6e73;
+    margin-top: 4px;
+}
+
+.fifth-left-wrapper .links-wrapper ul,
+.fifth-right-wrapper .links-wrapper ul,
+.sixth-left-wrapper .links-wrapper ul,
+.sixth-right-wrapper .links-wrapper ul {
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+.apple-logo::before {
+    content: "";
+    display: inline-block;
+    width: 28px;
+    height: 34px;
+    background-image: url("../image/logo.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    vertical-align: middle;
+    margin-right: 4px;
+    filter: invert(1);
+}
+
+/* =====================
+   SECTION 7 — Large TV/Movie Carousel
+   ===================== */
+
+.seventh-highlight-wrapper {
+    background-color: #ffffff;
+    padding: 40px 0 0;
+    overflow: visible;
+}
+
+.entertainment-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    color: #1d1d1f;
+    margin-bottom: 20px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.ent-top-carousel-container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+}
+
+.ent-top-track {
+    display: flex;
+    transition: transform 0.5s ease;
+    cursor: grab;
+    width: calc(9 * 50%); /* total width = number of cards × card width */
+    will-change: transform;
+    margin-top: 20px;
+}
+
+.ent-top-track:active {
+    cursor: grabbing;
+}
+
+.ent-top-card {
+    flex: 0 0 calc(100vw / 1.7);
+    width: calc(100vw / 1.7);
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.ent-top-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.ent-top-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 16px 20px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.6));
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.service-badge {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+}
+
+.service-badge img {
+    height: 20px;
+    filter: brightness(0) invert(1);
+}
+
+.mls-label {
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.ent-top-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.stream-btn {
+    background-color: rgba(255,255,255,0.85);
+    border: none;
+    border-radius: 999px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    font-family: 'Montserrat', sans-serif;
+    flex-shrink: 0;
+}
+
+.stream-btn:hover {
+    background-color: #ffffff;
+}
+
+.ent-top-desc {
+    color: rgba(255,255,255,0.9);
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.ent-dots {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    padding: 14px 0;
+}
+
+.ent-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #d2d2d7;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.ent-dot.active {
+    background-color: #1d1d1f;
+    width: 20px;
+    border-radius: 999px;
+}
+
+/* =====================
+   SECTION 8 — Small Service Cards Carousel
+   ===================== */
+
+.eighth-highlight-wrapper {
+    background-color: #ffffff;
+    padding: 0 0 40px;
+    overflow: visible;
+}
+
+.ent-bottom-carousel-container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+}
+
+
+.ent-bottom-track {
+    display: flex;
+    transition: transform 0.5s ease;
+    cursor: grab;
+    align-items: flex-start;
+    margin-top: 20px;
+}
+
+.ent-bottom-card {
+    flex: 0 0 calc(100vw / 6);
+    width: calc(100vw / 6);
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.ent-bottom-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.ent-bottom-info {
+    position: absolute;
+    inset: 0;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: linear-gradient(transparent 30%, rgba(0,0,0,0.6));
+    z-index: 1;
+}
+
+.ent-bottom-carousel-container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding-top: 0;
+}
+
+.ent-bottom-track {
+    display: flex;
+    transition: transform 0.5s ease;
+    cursor: grab;
+    align-items: flex-start;
+}
+
+.ent-bottom-track:active {
+    cursor: grabbing;
+}
+
+.ent-bottom-card {
+    flex: 0 0 calc(100vw / 5.5);
+    width: calc(100vw / 5.5);
+    height: 180px;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.ent-bottom-card img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.ent-bottom-info {
+    position: absolute;
+    inset: 0;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: linear-gradient(transparent 30%, rgba(0,0,0,0.6));
+    z-index: 1;
+}
+
+.ent-service-tag {
+    font-size: 10px;
+    font-weight: 600;
+    color: white;
+    align-self: flex-end;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.ent-service-tag img {
+    height: 10px;
+    width: auto;
+    filter: brightness(0) invert(1);
+    object-fit: contain;
+}
+
+.ent-bottom-meta {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 6px;
+}
+
+.ent-bottom-title {
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.3;
+    flex: 1;
+}
+
+.ent-action-btn {
+    background-color: rgba(255,255,255,0.85);
+    border: none;
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 11px;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    font-family: 'Montserrat', sans-serif;
+    flex-shrink: 0;
+}
+
+.ent-action-btn:hover {
+    background-color: #ffffff;
+}
+
+.ent-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.85);
+    border: none;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    font-size: 22px;
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    transition: background 0.2s;
+}
+
+.ent-arrow:hover { background: #ffffff; }
+.ent-arrow-left  { left: 12px; }
+.ent-arrow-right { right: 12px; }
